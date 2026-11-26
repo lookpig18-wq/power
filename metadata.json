@@ -1,0 +1,6 @@
+{
+  "name": "PEA Power Disconnection Scheduler",
+  "description": "ระบบคำนวณวันปล่อยงานงดจ่ายไฟ การไฟฟ้าส่วนภูมิภาค (PEA) ตามรอบบิล จดหน่วย ชำระเงิน ตัดชำระตัวแทน และอนุมัติงดจ่ายไฟ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
